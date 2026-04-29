@@ -1,0 +1,50 @@
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px 10px 0 0;
+}
+
+ul {
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.listan {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+.listan li {
+  list-style-type: none;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: #28282b;
+  margin: 10px;
+  color: white;
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.listan li h3,
+.listan li p {
+  margin: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+a {
+  color: rgb(236, 222, 17);
+}
+.titel {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+}
+.se-mer-link {
+  margin-left: 10px;
+}

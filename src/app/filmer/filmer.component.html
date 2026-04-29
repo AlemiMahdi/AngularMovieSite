@@ -1,0 +1,16 @@
+<div class="container">
+  <h1 class="titel">Filmer</h1>
+  <ul class="listan">
+    <li *ngFor="let film of filmer">
+      <img [src]="film.posterUrl" alt="{{ film.title }} Poster" />
+      <div class="film-detaljer">
+        <h3>{{ film.title }}</h3>
+        <p>Poäng: {{ film.poang }}</p>
+        <button (click)="laggTillFavoritFilm(film)">
+          Lägg till i favoriter
+        </button>
+      </div>
+    </li>
+  </ul>
+</div>
+<app-till-toppen-knapp></app-till-toppen-knapp>

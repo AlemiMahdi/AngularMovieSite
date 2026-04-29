@@ -1,0 +1,15 @@
+.tillTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: yellow;
+  border: none;
+  border-radius: 20px;
+  padding: 3px;
+  font-size: 15px;
+  cursor: pointer;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

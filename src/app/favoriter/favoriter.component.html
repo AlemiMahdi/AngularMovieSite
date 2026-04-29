@@ -1,0 +1,31 @@
+<div class="container">
+  <h2 class="titel">Favoritfilmer</h2>
+  <ul class="listan">
+    <li *ngFor="let film of favoritFilmer">
+      <img [src]="film.posterUrl" alt="{{ film.title }} Poster" />
+      <div class="film-detaljer">
+        <h3>{{ film.title }}</h3>
+        <p>Poäng: {{ film.poang }}</p>
+        <button (click)="taBortFavoritFilm(film)">
+          Ta bort från Favoriter
+        </button>
+      </div>
+    </li>
+  </ul>
+
+  <div>
+    <h2 class="titel">Favoritserier</h2>
+    <ul class="listan">
+      <li *ngFor="let serie of favoritSerier">
+        <img [src]="serie.posterUrl" alt="{{ serie.name }} Poster" />
+        <div class="film-detaljer">
+          <h3>{{ serie.name }}</h3>
+          <p>Rating: {{ serie.poang }}</p>
+          <button (click)="taBortFavoritSerie(serie)">
+            Ta bort från Favoriter
+          </button>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>

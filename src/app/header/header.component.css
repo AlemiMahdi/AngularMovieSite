@@ -1,0 +1,130 @@
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color: #fff;
+  padding: 10px;
+}
+
+.logo {
+  width: 100px;
+  padding-left: 150px;
+}
+
+.sok-bar {
+  flex-grow: 1;
+  margin: 0 20px;
+  display: flex;
+  flex-direction: row;
+}
+
+.sok-bar input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+}
+.sok-knapp {
+  background-color: rgb(168, 168, 42);
+  padding: 10px;
+  border-radius: 5px;
+}
+.sok-knapp:hover {
+  background-color: yellow;
+  cursor: pointer;
+}
+.meny {
+  width: 300px;
+  padding-right: 150px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.list a {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+}
+.list a:hover {
+  text-decoration: none;
+  color: black;
+  background-color: yellow;
+}
+
+.hamburger-menu {
+  display: none;
+}
+
+@media screen and (max-width: 1000px) {
+  .bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 500px;
+  }
+  .meny {
+    text-align: center;
+    padding: 0;
+    width: 100px;
+  }
+
+  .list {
+    display: none;
+    flex-direction: column;
+    background-color: #333;
+    margin-top: 10px;
+  }
+
+  .list.active {
+    display: flex;
+
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    transform: translateX(-30px);
+    background-color: rgb(24, 21, 21);
+    border-radius: 5px;
+    border: 1px yellow solid;
+  }
+
+  .list a {
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+  }
+  .list li {
+    width: 80px;
+  }
+  .list a:hover {
+    background-color: yellow;
+    color: black;
+  }
+
+  .hamburger-menu {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  .hamburger-menu:focus {
+    outline: none;
+  }
+  .logo {
+    max-width: 50px;
+    padding-left: 100px;
+  }
+}

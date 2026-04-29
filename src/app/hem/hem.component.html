@@ -1,0 +1,23 @@
+<div class="container">
+  <h2 class="titel">
+    Utvalda Filmer <a routerLink="filmer" class="se-mer-link"> Se mer</a>
+  </h2>
+  <ul class="listan">
+    <li *ngFor="let film of filmer.slice(0, 6)">
+      <img [src]="film.posterUrl" alt="{{ film.title }} Poster" />
+      <h3>{{ film.title }}</h3>
+      <p>Poäng: {{ film.poang }}</p>
+    </li>
+  </ul>
+  <h2 class="titel">
+    Utvalda Serier <a routerLink="serier" class="se-mer-link">Se mer</a>
+  </h2>
+  <ul class="listan">
+    <li *ngFor="let serie of serier.slice(0, 6)">
+      <img [src]="serie.posterUrl" alt="{{ serie.name }} Poster" />
+      <h3>{{ serie.name }}</h3>
+      <p>Rating: {{ serie.poang }}</p>
+    </li>
+  </ul>
+</div>
+<div class="container"></div>

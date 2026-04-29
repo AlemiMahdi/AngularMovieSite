@@ -1,0 +1,30 @@
+<div class="bar">
+  <div class="logo">Logo</div>
+  <div class="sok-bar">
+    <input type="text" placeholder="Sök efter önskad film eller serie..." />
+    <button class="sok-knapp">Sök</button>
+  </div>
+  <div class="meny">
+    <button class="hamburger-menu" (click)="togglaMenyn()">&#9776;</button>
+
+    <ul class="list" [ngClass]="{ active: isMenuOpen }">
+      <li (click)="stangMeny()">
+        <a
+          routerLink="/"
+          [routerLinkActiveOptions]="{ exact: true }"
+          routerLinkActive="active"
+          >Hem</a
+        >
+      </li>
+      <li (click)="stangMeny()">
+        <a routerLink="/filmer" routerLinkActive="active">Filmer</a>
+      </li>
+      <li (click)="stangMeny()">
+        <a routerLink="/serier" routerLinkActive="active">Serier</a>
+      </li>
+      <li (click)="stangMeny()">
+        <a routerLink="/favoriter" routerLinkActive="active">Favoriter</a>
+      </li>
+    </ul>
+  </div>
+</div>

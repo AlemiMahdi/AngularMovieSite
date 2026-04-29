@@ -1,0 +1,81 @@
+.listan li {
+  list-style-type: none;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: #28282b;
+  margin: 10px;
+  color: white;
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.listan img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px 10px 0 0;
+}
+
+.listan h3,
+.listan p {
+  margin: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.listan {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0;
+}
+.titel {
+  margin: 0;
+  padding: 0;
+}
+.listan li button {
+  background-color: yellow;
+
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin-top: 10px;
+  position: relative;
+}
+
+.listan li button::before {
+  content: "\2605";
+  font-size: 16px;
+  margin-right: 5px;
+}
+
+.listan li button:hover {
+  background-color: rgb(209, 209, 73);
+}
+.listan li .serier-detaljer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+
+.listan li .serier-detaljer h3,
+.listan li .serier-detaljer p,
+.listan li .serier-detaljer button {
+  margin: 5px 0;
+}
+.listan li .serier-detaljer h3 {
+  margin: 10px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+.titel {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+}

@@ -1,0 +1,16 @@
+<div class="container">
+  <h1 class="titel">Serier</h1>
+  <ul class="listan">
+    <li *ngFor="let serie of serier">
+      <img [src]="serie.posterUrl" alt="{{ serie.title }} Poster" />
+      <div class="serier-detaljer">
+        <h3>{{ serie.name }}</h3>
+        <p>Poäng: {{ serie.poang }}</p>
+        <button (click)="laggTillFavoritSerie(serie)">
+          Lägg till i favoriter
+        </button>
+      </div>
+    </li>
+  </ul>
+</div>
+<app-till-toppen-knapp></app-till-toppen-knapp>
